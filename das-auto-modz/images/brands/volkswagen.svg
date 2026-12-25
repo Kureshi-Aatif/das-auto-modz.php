@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 120" width="300" height="120">
+  <defs>
+    <linearGradient id="bgGrad_volkswagen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#14171d"/>
+      <stop offset="100%" stop-color="#0d0f13"/>
+    </linearGradient>
+    <linearGradient id="lineGrad_volkswagen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#001E50"/>
+      <stop offset="100%" stop-color="#e10600"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="298" height="118" rx="8" fill="url(#bgGrad_volkswagen)" stroke="#222733" stroke-width="1.5"/>
+  <line x1="20" y1="2" x2="80" y2="2" stroke="url(#lineGrad_volkswagen)" stroke-width="2.5"/>
+  <text x="50%" y="54" text-anchor="middle" fill="#FFFFFF" font-family="'Rajdhani', sans-serif" font-weight="700" font-size="24" letter-spacing="3">VOLKSWAGEN</text>
+  <text x="50%" y="78" text-anchor="middle" fill="#001E50" font-family="'Inter', sans-serif" font-weight="600" font-size="10" letter-spacing="2">R-PERFORMANCE</text>
+  <text x="50%" y="98" text-anchor="middle" fill="#667085" font-family="'Inter', sans-serif" font-weight="500" font-size="9" letter-spacing="1">WOLFSBURG, GERMANY</text>
+</svg>
